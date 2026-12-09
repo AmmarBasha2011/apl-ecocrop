@@ -1,20 +1,20 @@
 {
-  "name": "ecocrop",
-  "package": "ecocrop",
-  "version": "1.0.0",
-  "title": "مكتبة ecocrop — مكتبة ecocrop للغة APL للغة APL",
-  "description": "مكتبة ecocrop للغة APL. كلمات عربية للغة APL تلف حزمة ecocrop.",
-  "entry": "ecocrop_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ecocrop"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ecocrop"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ecocrop"
+ "name": "ecocrop",
+ "package": "ecocrop",
+ "version": "1.0.0",
+ "title": "مكتبة ecocrop للغة APL",
+ "description": "مكتبة ecocrop للغة APL. كلمات عربية للغة APL تلف حزمة ecocrop.",
+ "entry": "ecocrop_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ecocrop"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ecocrop"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ecocrop"
 }
