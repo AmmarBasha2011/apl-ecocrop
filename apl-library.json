@@ -3,7 +3,7 @@
  "package": "ecocrop",
  "version": "1.0.0",
  "title": "مكتبة ecocrop للغة APL",
- "description": "مكتبة ecocrop للغة APL. كلمات عربية للغة APL تلف حزمة ecocrop.",
+ "description": "ملاءمة المحاصيل البيئية بأسماء عربية: معالجة محاصيل متعددة وحذف المعاملات.",
  "entry": "ecocrop_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
